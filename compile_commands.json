@@ -1,0 +1,20 @@
+[
+    {
+        "command": "/home/nash/.platformio/packages/toolchain-gccarmnoneeabi@1.70201.0/bin/arm-none-eabi-gcc -mthumb -mcpu=cortex-m3 -x assembler-with-cpp -DPLATFORMIO=60120 -DSTM32F1 -DSTM32F103xB -DF_CPU=72000000L -I/home/nash/.platformio/packages/framework-cmsis@2.50501.200527/CMSIS/Include -I/home/nash/.platformio/packages/framework-cmsis-stm32f1/Include -c -o .pio/build/bluepill_f103c8/FrameworkCMSIS/gcc/startup_stm32f103xb.o /home/nash/.platformio/packages/framework-cmsis-stm32f1/Source/Templates/gcc/startup_stm32f103xb.S",
+        "directory": "/home/nash/dev/embed_elec/ADC",
+        "file": "/home/nash/.platformio/packages/framework-cmsis-stm32f1/Source/Templates/gcc/startup_stm32f103xb.S",
+        "output": ".pio/build/bluepill_f103c8/FrameworkCMSIS/gcc/startup_stm32f103xb.o"
+    },
+    {
+        "command": "/home/nash/.platformio/packages/toolchain-gccarmnoneeabi@1.70201.0/bin/arm-none-eabi-gcc -o .pio/build/bluepill_f103c8/FrameworkCMSIS/system_stm32f1xx.o -c -Os -ffunction-sections -fdata-sections -Wall -mthumb -mcpu=cortex-m3 -DPLATFORMIO=60120 -DSTM32F1 -DSTM32F103xB -DF_CPU=72000000L -I/home/nash/.platformio/packages/framework-cmsis@2.50501.200527/CMSIS/Include -I/home/nash/.platformio/packages/framework-cmsis-stm32f1/Include /home/nash/.platformio/packages/framework-cmsis-stm32f1/Source/Templates/system_stm32f1xx.c",
+        "directory": "/home/nash/dev/embed_elec/ADC",
+        "file": "/home/nash/.platformio/packages/framework-cmsis-stm32f1/Source/Templates/system_stm32f1xx.c",
+        "output": ".pio/build/bluepill_f103c8/FrameworkCMSIS/system_stm32f1xx.o"
+    },
+    {
+        "command": "/home/nash/.platformio/packages/toolchain-gccarmnoneeabi@1.70201.0/bin/arm-none-eabi-gcc -o .pio/build/bluepill_f103c8/src/main.o -c -Os -ffunction-sections -fdata-sections -Wall -mthumb -mcpu=cortex-m3 -DPLATFORMIO=60120 -DSTM32F1 -DSTM32F103xB -DF_CPU=72000000L -Iinclude -Isrc -I/home/nash/.platformio/packages/framework-cmsis@2.50501.200527/CMSIS/Include -I/home/nash/.platformio/packages/framework-cmsis-stm32f1/Include src/main.c",
+        "directory": "/home/nash/dev/embed_elec/ADC",
+        "file": "src/main.c",
+        "output": ".pio/build/bluepill_f103c8/src/main.o"
+    }
+]
